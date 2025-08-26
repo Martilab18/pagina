@@ -1,0 +1,42 @@
+.barra {
+    display: flex;
+    background-color: pink;
+    justify-content:flex-end;
+    justify-content: space-between;
+    cursor: pointer;
+}
+button{
+    border-radius: 20px;
+    border: solid 2px rgb(183, 16, 16);
+}
+h1 {
+    text-align: center;
+    background-color: rgba(221, 90, 90, 0.854);
+    color: white;
+}
+h3{
+    color: black;
+    font-size: 20px;
+    transition: color 0.2s ease;
+}
+h3:hover{
+    color:blueviolet;
+}
+.segundo {
+    margin-left: 150px;
+}
+
+.ultimo{
+    color: black;
+    transition: 0.1s ease;
+}
+.ultimo:hover{
+    color: red;
+}
+img{
+    display: flex;
+    align-items: center;
+    max-width: 300px;
+    border-radius: 20px;
+    border: solid pink 5px;
+}
